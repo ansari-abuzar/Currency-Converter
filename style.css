@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cutive&display=swap');
 *{
     margin: 0;
     padding: 0;
@@ -9,6 +10,13 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    font-family: "Cutive";
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+h2{
+    font-size: 2rem;
 }
 
 .container{
@@ -81,6 +89,7 @@ form button{
     background-color: #63372C;
     color: #F2E5D7;
     height: 4rem;
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     cursor: pointer;
+    font-family: "Cutive";
 }
